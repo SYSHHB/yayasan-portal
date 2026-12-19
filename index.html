@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="ms">
+<html lang="ms" data-app="portal">
 <head>
 <meta charset="utf-8">
+<script src="syshhb-ui.js?v=1"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SYSHHB IT Portal</title>
 <meta name="theme-color" content="#27a047">
@@ -913,6 +914,7 @@ body:has(#splash:not(.hide)) .bnav,body:has(#splash:not(.hide)) .fab{visibility:
 
 </style>
 
+<link rel="stylesheet" href="syshhb-ui.css?v=1">
 </head>
 <body>
 <div class="nav-backdrop" id="navBackdrop" onclick="document.body.classList.remove('nav-open')"></div>
@@ -963,7 +965,10 @@ const SYSTEMS = [
     en:{name:"SYSHHB Document Library", desc:"Upload, search and store documents easily."} },
   { icon:"🗺️", t:["#d6f3f1","#6fcfc6"], url:"https://map.syayasan.edu.bn/",
     ms:{name:"SYSHHB School Map", desc:"Pelan lantai sekolah, cari kod bilik dan nama kelas."},
-    en:{name:"SYSHHB School Map", desc:"School floor plans, search by room code and class name."} }
+    en:{name:"SYSHHB School Map", desc:"School floor plans, search by room code and class name."} },
+  { icon:"📱", t:["#ffe3d6","#f2a37e"], url:"https://tablet.syayasan.edu.bn/",
+    ms:{name:"SYSHHB iPad Leasing", desc:"Tempah iPad: pilih tarikh dan sesi, kemudian hantar borang."},
+    en:{name:"SYSHHB iPad Leasing", desc:"Book an iPad: pick a date and session, then send the form."} }
 ];
 const HM = ["Muharram","Safar","Rabiulawal","Rabiulakhir","Jamadilawal","Jamadilakhir","Rejab","Syaaban","Ramadan","Syawal","Zulkaedah","Zulhijjah"];
 const T = {
